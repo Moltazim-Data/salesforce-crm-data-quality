@@ -1,0 +1,142 @@
+External_ID,Account_External_ID,First_Name,Last_Name,Title,Email,Phone,Language,Marketing_Consent
+CON-0077,ACC-0025,Stefan,Weber,Assistenz,stefan.weber@alpen-025.at,+43 664 3290229,German,No
+CON-0090,ACC-0029,sophie,FISCHER,Office Manager,sophie.fischer@naschmarkt-029.at,+43 664 2686231,German,
+CON-0063,ACC-0021,Katharina,Maier,Office Manager,katharina.maier@naschmarkt-021.at,+43 664 5521644,English,Yes
+CON-0030,ACC-0010,Lena,Reiter,Hausverwaltung,lena.reiter@ost-010.at,+43 664 9111742,German,
+CON-0032,ACC-0011,Paul,Schmid,Head of Operations,paul.schmid@leopold-011.at,+43 664 7358385,German,Yes
+CON-0034,ACC-0011,Lena,Berger,Einkauf,lena.berger@leopold-011.at,+43 664 5635017,English,Yes
+CON-0136,ACC-9999,David,Berger,Geschäftsführung,david.berger@hernals-045.at,+43 664 6243275,English,No
+CON-0028,ACC-0009,Anna,Fischer,Hausverwaltung,anna.fischer@mariahilf-009.at,+43 664 9224219,German,nein
+CON-0020,ACC-0007,Stefan,Pichler,Facility Manager,stefan.pichler@prater-007.at,+43 664 3117636,German,Yes
+CON-0023,ACC-0008,David,Maier,Office Manager,david.maier@favoriten-008.at,+43 664 6233774,English,Yes
+CON-0141,ACC-0008,Hannah,Eder,Assistenz,hannah.ederfavoriten-008.at,,German,Yes
+CON-0049,ACC-0016,Lukas,Pichler,Facility Manager,lukas.pichler@mur-016.at,+43 664 6097514,German,Yes
+CON-0031,ACC-0010,Katharina,Hofer,Einkauf,katharina.hofer@ost-010.at,+43 664 5118725,German,No
+CON-0116,ACC-0038,David,Winkler,Head of Operations,david.winkler@naschmarkt-038.at,+43 664 7847048,German,Yes
+CON-0080,ACC-0026,florian,WINKLER,Einkauf,,+43 664 6577416,English,Yes
+CON-0069,ACC-0023,Lisa,Gruber,Assistenz,lisa.gruber@bisamberg-023.at,+43 664 8750676,German,Yes
+CON-0129,ACC-0044,Anna,Huber,Geschäftsführung,anna.huber@hernals-044.at,+43 664 7738019,German,Yes
+CON-0001,ACC-0001,Laura,Schmid,Assistenz,laura.schmid@stadtpark-001.at,+43 664 9910914,English,Yes
+CON-0060,ACC-0020,Marie,Leitner,Assistenz,marie.leitner@ring-020.at,+43 664 7752972,German,Yes
+CON-0008,ACC-0003,Florian,Schmid,Geschäftsführung,florian.schmid@favoriten-003.at,+43 664 2044645,German,No
+CON-0088,ACC-0028,Hannah,Berger,Assistenz,hannah.berger@hernals-028.at,+43 664 9186400,English,Yes
+CON-0021,ACC-0007,David,Maier,Facility Manager,david.maier@prater-007.at,+43 664 8801975,English,No
+CON-0095,ACC-0030,Laura,Mayer,Geschäftsführung,laura.mayer@hofburg-030.at,+43 664 5261032,German,Y
+CON-0013,ACC-0005,Hannah,Steiner,Hausverwaltung,hannah.steiner@karl-005.at,+43 664 8841505,German,Yes
+CON-0138,ACC-0032,Laura,Müller,Assistenz,laura.mueller@karl-032.at,,German,No
+CON-0130,ACC-0044,David,,Assistenz,david.winkler@hernals-044.at,+43 664 8441741,German,Yes
+CON-0075,ACC-0024,Jakob,Weber,Assistenz,jakob.weber@alpen-024.at,+43 664 5587308,German,No
+CON-0019,ACC-0006,Sophie,Huber,Hausverwaltung,sophie.huber@stadtpark-006.at,+43 664 1520596,German,Yes
+CON-0036,ACC-0012,Paul,Winkler,Assistenz,paul.winkler@kahlenberg-012.at,+43 664 9234615,German,Yes
+CON-0074,ACC-0024,David,Schmid,Office Manager,,+43 664 3583206,German,Yes
+CON-0015,ACC-0005,Tobias,Pichler,Hausverwaltung,tobias.pichler@karl-005.at,+43 664 8746014,German,Yes
+CON-0054,ACC-0018,Felix,Schwarz,Office Manager,felix.schwarz@belvedere-018.at,+43 664 3626181,German,No
+CON-0132,ACC-0044,Stefan,Maier,Head of Operations,stefan.maier@hernals-044.at,+43 664 6455706,German,Yes
+CON-0068,ACC-0022,Marie,Wagner,Einkauf,marie.wagner@hernals-022.at,+43 664 5234550,German,Yes
+CON-0053,ACC-0018,Julia,Hofer,Assistenz,julia.hofer@belvedere-018.at,+43 664 2362099,German,Yes
+CON-0065,ACC-0022,Tobias,Winkler,Office Manager,tobias.winkler@hernals-022.at,+43 664 8885465,German,No
+CON-0108,ACC-0034,Laura,Mayer,Hausverwaltung,laura.mayer@ring-034.at,+43 664 7667458,English,No
+CON-0109,ACC-0035,Hannah,Gruber,Einkauf,hannah.gruber@bisamberg-035.at,+43 664 3073474,German,No
+CON-0073,ACC-0024,Jakob,Schwarz,Office Manager,jakob.schwarz@alpen-024.at,+43 664 7844947,German,Yes
+CON-0071,ACC-0023,Lukas,Moser,Einkauf,lukas.moser@bisamberg-023.at,+43 664 3198037,German,No
+CON-0101,ACC-0032,Katharina,Huber,Head of Operations,katharina.huber@karl-032.at,+43 664 9333700,German,Yes
+CON-0059,ACC-0020,Jakob,Reiter,Assistenz,jakob.reiter@ring-020.at,+43 664 5842082,German,Yes
+CON-0009,ACC-0003,Hannah,Maier,Assistenz,hannah.maier@favoriten-003.at,+43 664 1327691,English,No
+CON-0003,ACC-0001,Marie,Steiner,Assistenz,marie.steiner@stadtpark-001.at,+43 664 8963715,German,No
+CON-0029,ACC-0010,Marie,Pichler,Geschäftsführung,marie.pichler@ost-010.at,+43 664 3955087,English,Yes
+CON-0122,ACC-0041,Sarah,Pichler,Hausverwaltung,sarah.pichlerleopold-041.at,+43 664 1047572,German,Yes
+CON-0039,ACC-0013,Tobias,Schwarz,Einkauf,tobias.schwarz@hernals-013.at,+43 664 6902401,English,No
+CON-0128,ACC-0043,Paul,Reiter,Office Manager,paul.reiter@schoenbrunn-043.at,+43 664 9748499,German,No
+CON-0002,ACC-0001,sarah,SCHMID,Head of Operations,sarah.schmid@stadtpark-001.at,+43 664 9468772,German,Yes
+CON-0076,ACC-0025,Paul,Schmid,Head of Operations,paul.schmid@alpen-025.at,+43 664 3426689,German,Yes
+CON-0094,ACC-0030,Hannah,Reiter,Assistenz,hannah.reiter@hofburg-030.at,+43 664 5040453,German,Yes
+CON-0137,ACC-0012,Sophie,Leitner,Facility Manager,sophie.leitner@kahlenberg-012.at,,English,Yes
+CON-0098,ACC-0031,Marie,Leitner,Facility Manager,marie.leitner@lobau-031.at,+43 664 7454081,German,Yes
+CON-0113,ACC-0037,Laura,Huber,Office Manager,laura.huber@mariahilf-037.at,+43 664 6106390,German,Yes
+CON-0081,ACC-0026,Hannah,Schmid,Einkauf,hannah.schmid@kahlenberg-026.at,+43 664 4165061,English,Yes
+CON-0133,ACC-0045,Jakob,Schmid,Head of Operations,jakob.schmid@hernals-045.at,+43 664 8217547,German,Yes
+CON-0062,ACC-0021,Sarah,Reiter,Einkauf,sarah.reiter@naschmarkt-021.at,+43 664 1433940,German,Yes
+CON-0103,ACC-0032,Laura,Müller,Assistenz,laura.mueller@karl-032.at,+43 664 1661401,German,No
+CON-0112,ACC-0036,Sophie,Schmid,Assistenz,sophie.schmid@naschmarkt-036.at,+43 664 6069909,English,No
+CON-0004,ACC-0002,Lena,Weber,Geschäftsführung,lena.weber@leopold-002.at,+43 664 5013879,German,No
+CON-0117,ACC-0038,Elias,Moser,Geschäftsführung,elias.moser@naschmarkt-038.at,+43 664 8460758,German,No
+CON-0120,ACC-0040,Stefan,Gruber,Office Manager,stefan.gruber@ring-040.at,+43 664 6595355,German,Yes
+CON-0018,ACC-0006,Simon,Gruber,Assistenz,simon.gruber@@stadtpark-006.at,+43 664 1873851,German,Yes
+CON-0110,ACC-0035,Lena,Maier,Geschäftsführung,lena.maier@bisamberg-035.at,+43 664 7232293,German,Yes
+CON-0107,ACC-0034,Jakob,Berger,Hausverwaltung,jakob.berger@ring-034.at,+43 664 2932227,German,Yes
+CON-0121,ACC-0040,Katharina,Moser,Office Manager,katharina.moser@ring-040.at,+43 664 4475523,English,Yes
+CON-0072,ACC-0024,Simon,Müller,Office Manager,simon.mueller@alpen-024.at,+43 664 5014745,English,ja
+CON-0135,ACC-0045,Paul,Fischer,Einkauf,paul.fischer@hernals-045.at,+43 664 8608449,German,No
+CON-0111,ACC-0036,Simon,Gruber,Head of Operations,simon.gruber@@naschmarkt-036.at,+43 664 6503032,English,Yes
+CON-0022,ACC-0008,Felix,Reiter,Head of Operations,FELIX.REITER@FAVORITEN-008.AT,+43 664 2921542,German,No
+CON-0085,ACC-0027,David,Weber,Geschäftsführung,david.weber@alpen-027.at,+43 664 1257489,English,Yes
+CON-0058,ACC-0019,Laura,Hofer,Hausverwaltung,laura.hofer@leopold-019.at,+43 664 3386328,German,ja
+CON-0134,ACC-0045,David,Schwarz,Assistenz,david.schwarz@hernals-045.at,+43 664 4607488,German,No
+CON-0079,ACC-0026,Jakob,Maier,Head of Operations,jakob.maier@kahlenberg-026.at,+43 664 9214801,German,No
+CON-0082,ACC-0027,Hannah,Mayer,Hausverwaltung,hannah.mayer@alpen-027.at,+43 664 7891662,German,No
+CON-0104,ACC-0033,Katharina,Fuchs,Assistenz,katharina.fuchs@karl-033.at,+43 664 3204724,German,No
+CON-0014,ACC-0005,Florian,Gruber,Geschäftsführung,,+43 664 1454696,German,Yes
+CON-0042,ACC-0014,Julia,Winkler,Einkauf,julia.winkler@lobau-014.at,+43 664 9801946,English,No
+CON-0127,ACC-0043,Elias,Weber,Head of Operations,elias.weber@schoenbrunn-043.at,+43 664 2829622,German,Yes
+CON-0115,ACC-0038,Florian,Fischer,Head of Operations,florian.fischer@naschmarkt-038.at,+43 664 3592464,German,Yes
+CON-0093,ACC-0030,Katharina,Steiner,Facility Manager,katharina.steiner@hofburg-030.at,+43 664 3937176,German,Yes
+CON-0078,ACC-0025,Tobias,Berger,Hausverwaltung,tobias.berger@alpen-025.at,+43 664 9518424,German,Yes
+CON-0099,ACC-0031,Paul,Eder,Head of Operations,paul.eder@lobau-031.at,+43 664 7022335,English,No
+CON-0140,ACC-0003,Florian,Schmid,Geschäftsführung,florian.schmid@favoriten-003.at,,German,No
+CON-0055,ACC-0018,Marie,,Geschäftsführung,marie.reiter@belvedere-018.at,+43 664 5886520,German,Yes
+CON-0011,ACC-0004,Florian,Reiter,Facility Manager,florian.reiter@semmering-004.at,+43 664 9191131,German,No
+CON-0124,ACC-0042,Laura,,Einkauf,laura.gruber@belvedere-042.at,+43 664 4991829,English,No
+CON-0067,ACC-0022,Tobias,Winkler,Einkauf,tobias.winkler@hernals-022.at,+43 664 7718473,English,Yes
+CON-0106,ACC-0034,Lisa,Weber,Einkauf,lisa.weber@ring-034.at,+43 664 3760597,German,No
+CON-0092,ACC-0029,Elias,Fuchs,Geschäftsführung,elias.fuchs@naschmarkt-029.at,+43 664 3442255,German,Yes
+CON-0089,ACC-0029,Sophie,Mayer,Assistenz,sophie.mayer@naschmarkt-029.at,+43 664 5821419,German,Yes
+CON-0064,ACC-0021,Felix,Winkler,Head of Operations,felix.winkler@naschmarkt-021.at,+43 664 8419378,German,Yes
+CON-0024,ACC-0008,Hannah,Eder,Assistenz,hannah.ederfavoriten-008.at,+43 664 4327421,German,Yes
+CON-0044,ACC-0015,Anna,Schwarz,Facility Manager,anna.schwarz@bisamberg-015.at,+43 664 5602180,German,Yes
+CON-0050,ACC-0017,Florian,Fischer,Head of Operations,florian.fischer@bisamberg-017.at,+43 664 4786401,English,No
+CON-0057,ACC-0019,Katharina,Moser,Geschäftsführung,katharina.moser@leopold-019.at,+43 664 2925626,English,Yes
+CON-0096,ACC-0031,Anna,Schmid,Einkauf,anna.schmid@@lobau-031.at,+43 664 3650391,German,No
+CON-0052,ACC-0018,Lukas,Reiter,Assistenz,lukas.reiter@belvedere-018.at,+43 664 2664863,German,Yes
+CON-0056,ACC-9999,Jakob,Schmid,Office Manager,jakob.schmid@leopold-019.at,+43 664 4916201,German,Yes
+CON-0048,ACC-0016,Sophie,Eder,Geschäftsführung,sophie.eder@mur-016.at,+43 664 2242892,English,Yes
+CON-0016,ACC-0005,Lena,Eder,Einkauf,lena.eder@karl-005.at,+43 664 4551070,German,No
+CON-0131,ACC-0044,Sarah,Reiter,Facility Manager,sarah.reiter@hernals-044.at,+43 664 2101965,German,No
+CON-0043,ACC-0014,David,Moser,Einkauf,david.moser@lobau-014.at,+43 664 4816534,German,Yes
+CON-0084,ACC-0027,Laura,Weber,Head of Operations,laura.weber@alpen-027.at,+43 664 6569946,German,No
+CON-0007,ACC-0003,Laura,Moser,Office Manager,laura.moser@favoriten-003.at,+43 664 7960328,German,No
+CON-0100,ACC-0032,Jakob,Gruber,Hausverwaltung,jakob.gruber@karl-032.at,+43 664 7640518,German,Yes
+CON-0046,ACC-0015,David,Gruber,Head of Operations,david.gruber@bisamberg-015.at,+43 664 5770422,German,No
+CON-0037,ACC-0012,Sophie,Leitner,Facility Manager,sophie.leitner@kahlenberg-012.at,+43 664 7784725,English,Yes
+CON-0025,ACC-0009,Paul,Müller,Assistenz,PAUL.MUELLER@MARIAHILF-009.AT,+43 664 6059717,English,Yes
+CON-0083,ACC-0027,Simon,Eder,Geschäftsführung,simon.eder@alpen-027.at,+43 664 3551903,German,Yes
+CON-0097,ACC-0031,Elias,Maier,Einkauf,elias.maier@lobau-031.at,+43 664 8118722,English,No
+CON-0005,ACC-0002,Sophie,Leitner,Facility Manager,sophie.leitner@leopold-002.at,+43 664 5558623,German,No
+CON-0033,ACC-0011,Simon,Berger,Facility Manager,simon.berger@leopold-011.at,+43 664 9179730,German,No
+CON-0061,ACC-0021,Simon,Schmid,Office Manager,simon.schmid@naschmarkt-021.at,+43 664 1668752,German,Yes
+CON-0070,ACC-0023,julia,WEBER,Einkauf,julia.weber@bisamberg-023.at,+43 664 9363326,English,No
+CON-0105,ACC-0033,Sarah,Fischer,Facility Manager,sarah.fischer@karl-033.at,+43 664 4368777,German,Yes
+CON-0051,ACC-0017,Marie,Schmid,Einkauf,marie.schmid@bisamberg-017.at,+43 664 8194570,German,Yes
+CON-0066,ACC-0022,Sarah,Berger,Assistenz,sarah.berger@hernals-022.at,+43 664 2754894,German,No
+CON-0040,ACC-0013,Lena,,Einkauf,lena.leitner@hernals-013,+43 664 4867786,German,Yes
+CON-0041,ACC-0013,Julia,Berger,Office Manager,julia.berger@hernals-013.at,+43 664 9990305,English,Yes
+CON-0125,ACC-0042,Anna,Steiner,Einkauf,anna.steiner@belvedere-042.at,+43 664 1879109,German,Yes
+CON-0114,ACC-0037,David,Mayer,Head of Operations,david.mayer@mariahilf-037.at,+43 664 3276065,German,No
+CON-0126,ACC-0043,Lisa,Müller,Assistenz,lisa.mueller@schoenbrunn-043.at,+43 664 2066326,German,No
+CON-0102,ACC-0032,Stefan,Fuchs,Facility Manager,stefan.fuchs@karl-032.at,+43 664 4189885,English,No
+CON-0006,ACC-0003,Sophie,Pichler,Facility Manager,sophie.pichler@favoriten-003.at,+43 664 4879923,German,Yes
+CON-0026,ACC-0009,David,Maier,Hausverwaltung,david.maier@mariahilf-009.at,+43 664 1689025,German,Yes
+CON-0038,ACC-0012,Jakob,Maier,Einkauf,jakob.maier@kahlenberg-012.at,+43 664 8939993,English,Yes
+CON-0010,ACC-0004,Anna,Fuchs,Einkauf,anna.fuchs@semmering-004.at,+43 664 7542890,German,Yes
+CON-0118,ACC-0039,Elias,Schwarz,Assistenz,elias.schwarz@hofburg-039.at,+43 664 7017548,German,No
+CON-0017,ACC-0006,Hannah,Hofer,Hausverwaltung,hannah.hofer@stadtpark-006.at,+43 664 8072684,German,Yes
+CON-0139,ACC-0006,Simon,Gruber,Assistenz,simon.gruber@@stadtpark-006.at,,German,Yes
+CON-0047,ACC-0016,sarah,STEINER,Office Manager,sarah.steiner@mur-016.at,+43 664 5235884,German,Yes
+CON-0123,ACC-0041,Laura,Schwarz,Einkauf,laura.schwarz@leopold-041.at,+43 664 3927575,German,Yes
+CON-0119,ACC-0039,Lena,Moser,Office Manager,lena.moser@hofburg-039.at,+43 664 8628891,German,Yes
+CON-0045,ACC-0015,Florian,Leitner,Assistenz,florian.leitner@bisamberg-015.at,+43 664 3118618,English,No
+CON-0087,ACC-0028,hannah,WAGNER,Hausverwaltung,hannah.wagner@hernals-028.at,+43 664 6512415,English,Yes
+CON-0091,ACC-0029,Jakob,Gruber,Office Manager,,+43 664 6442103,German,No
+CON-0012,ACC-0004,Tobias,Winkler,Office Manager,tobias.winkler@semmering-004.at,+43 664 7523941,German,Yes
+CON-0035,ACC-0012,Julia,Wagner,Facility Manager,julia.wagner@kahlenberg-012.at,+43 664 7818732,German,Yes
+CON-0086,ACC-0028,Laura,Wagner,Geschäftsführung,laura.wagner@hernals-028.at,+43 664 5446344,German,Yes
+CON-0027,ACC-0009,Tobias,Fuchs,Office Manager,,+43 664 9488613,English,No

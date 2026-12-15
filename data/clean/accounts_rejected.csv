@@ -1,0 +1,6 @@
+External_ID,Account_Name,Industry,Billing_Street,Billing_PostalCode,Billing_City,Billing_Country,Phone,Employees,Customer_Type,Duplicate_Of,Reject_Reason
+ACC-0038,Naschmarkt Technik KG,Education,Hauptstraße 49,1100,Wien,Austria,+4312398711,25,Prospect,ACC-0021,Possible duplicate account (same name ignoring legal form + same city) - review
+ACC-0046,Bisamberg Hotel KG,Hospitality,Hauptstraße 119,3100,St. Pölten,Austria,+4315716038,25,Customer,ACC-0015,Possible duplicate account (same name ignoring legal form + same city) - review
+ACC-0047,KAHLENBERG HANDELS GMBH & CO KG,Manufacturing,Bahnhofplatz 77,1030,Wien,Austria,+4316799669,40,Customer,ACC-0012,Possible duplicate account (same name ignoring legal form + same city) - review
+ACC-0048,Hernals Handels KG,Office Services,Hauptstraße 39,6020,Innsbruck,Austria,+4314934443,80,Customer,ACC-0045,Possible duplicate account (same name ignoring legal form + same city) - review
+ACC-0049,RING GASTRO KG,Hospitality,Gartengasse 99,1010,Wien,Austria,+4313335291,25,Partner,ACC-0034,Possible duplicate account (same name ignoring legal form + same city) - review

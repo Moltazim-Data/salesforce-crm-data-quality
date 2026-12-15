@@ -1,0 +1,5 @@
+External_ID,Account_External_ID,Opportunity_Name,Stage,Amount,Close_Date,Product_Line,Loss_Reason,Reject_Reason
+OPP-0003,ACC-0001,Stadtpark – Washroom Hygiene,Closed Lost,3500.00,2026-02-06,Washroom Hygiene,,Closed Lost without loss reason
+OPP-0031,ACC-0022,Hernals – Mat Service,Closed Lost,12500.00,2026-10-20,Mat Service,,Closed Lost without loss reason
+OPP-0052,ACC-0035,Bisamberg – Mat Service,Closed Lost,6200.00,2026-08-22,Mat Service,,Closed Lost without loss reason
+OPP-0054,ACC-0036,Naschmarkt – Cleanroom,Qualification,,2026-04-28,Cleanroom,,Missing/invalid amount

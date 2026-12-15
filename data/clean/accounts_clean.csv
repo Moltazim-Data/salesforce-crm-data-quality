@@ -1,0 +1,45 @@
+External_ID,Account_Name,Industry,Billing_Street,Billing_PostalCode,Billing_City,Billing_Country,Phone,Employees,Customer_Type
+ACC-0001,Stadtpark Klinik GmbH,Healthcare,Ringstraße 18,,Linz,Austria,+4319542679,300,Customer
+ACC-0002,Leopold Gastro GmbH,Hospitality,Ringstraße 30,1010,Wien,Austria,+4317171434,150,Prospect
+ACC-0003,Favoriten Gastro AG,Office Services,Gartengasse 104,3100,St. Pölten,Austria,+4312063615,300,Partner
+ACC-0004,Semmering Bürodienst AG,Retail,Hauptstraße 12,8010,Graz,Austria,+4315892584,40,Customer
+ACC-0005,Karl Bürodienst GmbH,Office Services,Hauptstraße 119,3100,St. Pölten,Austria,+4315872291,150,Customer
+ACC-0006,Stadtpark Bildungs AG,Hospitality,Ringstraße 99,1030,Wien,Austria,+4314962307,650,Prospect
+ACC-0007,Prater Gastro KG,Education,Gartengasse 21,,St. Pölten,Austria,+4315796820,25,Customer
+ACC-0008,Favoriten Klinik AG,Healthcare,Bahnhofplatz 49,8010,Graz,Austria,+4314764598,300,Customer
+ACC-0009,Mariahilf Hotel AG,Retail,Bahnhofplatz 35,1010,Wien,Austria,+4312674456,150,Customer
+ACC-0010,Ost Logistik GmbH & Co KG,Healthcare,Gartengasse 18,3100,St. Pölten,Austria,+4314529830,40,Partner
+ACC-0011,Leopold Gastro KG,Healthcare,Industriestraße 64,8010,Graz,Austria,+4312931771,650,Customer
+ACC-0012,Kahlenberg Handels GmbH & Co KG,Manufacturing,Bahnhofplatz 77,1030,Wien,Austria,+4316799669,40,Customer
+ACC-0013,Hernals Klinik KG,Hospitality,Gartengasse 56,5020,Salzburg,Austria,+4313618433,12,Customer
+ACC-0014,Lobau Handels GmbH,Education,Industriestraße 78,4020,Linz,Austria,+4314033504,40,Prospect
+ACC-0015,Bisamberg Hotel KG,Hospitality,Hauptstraße 119,3100,St. Pölten,Austria,+4315716038,25,Customer
+ACC-0016,Mur Klinik GmbH,Hospitality,Industriestraße 99,3100,St. Pölten,Austria,+4313283103,300,Partner
+ACC-0017,Bisamberg Handels KG,Healthcare,Industriestraße 97,6020,Innsbruck,Austria,+4319474295,300,Customer
+ACC-0018,Belvedere Bildungs GmbH & Co KG,Hospitality,Ringstraße 29,3100,St. Pölten,Austria,+4312656539,12,Prospect
+ACC-0019,Leopold Technik GmbH,Education,Hauptstraße 30,1030,Wien,Austria,+4312691514,650,Customer
+ACC-0020,Ring Technik KG,Healthcare,Industriestraße 17,3100,St. Pölten,Austria,+4319408744,25,Partner
+ACC-0021,Naschmarkt Technik GmbH,Education,Bahnhofplatz 46,1030,Wien,Austria,+4316337735,80,Customer
+ACC-0022,Hernals Klinik GmbH,Education,Gartengasse 103,6020,Innsbruck,Austria,+4313115073,25,Prospect
+ACC-0023,Bisamberg Logistik AG,Healthcare,Gartengasse 60,6020,Innsbruck,Austria,+4314552235,80,Customer
+ACC-0024,Alpen Hotel GmbH,Healthcare,Bahnhofplatz 63,8010,Graz,Austria,+4316924502,650,Partner
+ACC-0025,Alpen Handels GmbH & Co KG,Manufacturing,Gartengasse 119,1010,Wien,Austria,+4316655673,80,Partner
+ACC-0026,Kahlenberg Technik KG,Hospitality,Industriestraße 95,8010,Graz,Austria,+4317551998,300,Customer
+ACC-0027,Alpen Hotel GmbH & Co KG,Hospitality,Industriestraße 11,1100,Wien,Austria,+4313902122,150,Customer
+ACC-0028,Hernals Technik GmbH & Co KG,Office Services,Ringstraße 75,,Wien,Austria,+4318081651,150,Customer
+ACC-0029,Naschmarkt Bildungs KG,Education,Gartengasse 31,8010,Graz,Austria,+4314717484,25,Customer
+ACC-0030,Hofburg Bildungs GmbH,Manufacturing,Industriestraße 73,1010,Wien,Austria,+4313022200,150,Prospect
+ACC-0031,Lobau Bürodienst AG,Hospitality,Ringstraße 48,5020,Salzburg,Austria,+4314913584,80,Customer
+ACC-0032,Karl Hotel KG,Healthcare,Gartengasse 15,1030,Wien,Austria,+4313093546,40,Customer
+ACC-0033,Karl Technik KG,Education,Gartengasse 65,8010,Graz,Austria,+4317005114,650,Customer
+ACC-0034,Ring Gastro KG,Hospitality,Gartengasse 99,1010,Wien,Austria,+4313335291,25,Partner
+ACC-0035,Bisamberg Gastro GmbH,Hospitality,Ringstraße 70,1030,Wien,Austria,+4312367049,150,Prospect
+ACC-0036,Naschmarkt Handels GmbH,Retail,Hauptstraße 116,4020,Linz,Austria,+4315664441,300,Prospect
+ACC-0037,Mariahilf Gastro AG,Healthcare,Ringstraße 113,8010,Graz,Austria,+4316221406,25,Customer
+ACC-0039,Hofburg Bildungs KG,Healthcare,Hauptstraße 85,8010,Graz,Austria,+4313977528,40,Customer
+ACC-0040,Ring Bürodienst KG,Education,Industriestraße 43,6020,Innsbruck,Austria,+4312282889,40,Prospect
+ACC-0041,Leopold Bürodienst GmbH,Office Services,Bahnhofplatz 45,1030,Wien,Austria,+4319466139,80,Customer
+ACC-0042,Belvedere Technik KG,Education,Bahnhofplatz 1,1010,Wien,Austria,+4317329821,300,Prospect
+ACC-0043,Schönbrunn Gastro GmbH,Office Services,Gartengasse 85,5020,Salzburg,Austria,+4313275920,150,Customer
+ACC-0044,Hernals Gastro KG,Education,Gartengasse 71,6020,Innsbruck,Austria,+4313304143,80,Partner
+ACC-0045,Hernals Handels KG,Office Services,Hauptstraße 39,6020,Innsbruck,Austria,+4314934443,80,Customer

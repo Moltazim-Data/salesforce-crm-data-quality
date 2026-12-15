@@ -1,0 +1,18 @@
+External_ID,Account_External_ID,First_Name,Last_Name,Title,Email,Phone,Language,Marketing_Consent,Reject_Reason
+CON-0136,ACC-9999,David,Berger,Geschäftsführung,david.berger@hernals-045.at,+436646243275,English,No,Account not found (orphan)
+CON-0141,ACC-0008,Hannah,Eder,Assistenz,hannah.ederfavoriten-008.at,,German,Yes,Invalid email
+CON-0130,ACC-0044,David,,Assistenz,david.winkler@hernals-044.at,+436648441741,German,Yes,Missing last name (required field)
+CON-0122,ACC-0041,Sarah,Pichler,Hausverwaltung,sarah.pichlerleopold-041.at,+436641047572,German,Yes,Invalid email
+CON-0103,ACC-0032,Laura,Müller,Assistenz,laura.mueller@karl-032.at,+436641661401,German,No,Duplicate contact (same email)
+CON-0018,ACC-0006,Simon,Gruber,Assistenz,simon.gruber@@stadtpark-006.at,+436641873851,German,Yes,Invalid email
+CON-0111,ACC-0036,Simon,Gruber,Head of Operations,simon.gruber@@naschmarkt-036.at,+436646503032,English,Yes,Invalid email
+CON-0140,ACC-0003,Florian,Schmid,Geschäftsführung,florian.schmid@favoriten-003.at,,German,No,Duplicate contact (same email)
+CON-0055,ACC-0018,Marie,,Geschäftsführung,marie.reiter@belvedere-018.at,+436645886520,German,Yes,Missing last name (required field)
+CON-0124,ACC-0042,Laura,,Einkauf,laura.gruber@belvedere-042.at,+436644991829,English,No,Missing last name (required field)
+CON-0067,ACC-0022,Tobias,Winkler,Einkauf,tobias.winkler@hernals-022.at,+436647718473,English,Yes,Duplicate contact (same email)
+CON-0024,ACC-0008,Hannah,Eder,Assistenz,hannah.ederfavoriten-008.at,+436644327421,German,Yes,Invalid email
+CON-0096,ACC-0031,Anna,Schmid,Einkauf,anna.schmid@@lobau-031.at,+436643650391,German,No,Invalid email
+CON-0056,ACC-9999,Jakob,Schmid,Office Manager,jakob.schmid@leopold-019.at,+436644916201,German,Yes,Account not found (orphan)
+CON-0037,ACC-0012,Sophie,Leitner,Facility Manager,sophie.leitner@kahlenberg-012.at,+436647784725,English,Yes,Duplicate contact (same email)
+CON-0040,ACC-0013,Lena,,Einkauf,lena.leitner@hernals-013,+436644867786,German,Yes,Missing last name (required field)
+CON-0139,ACC-0006,Simon,Gruber,Assistenz,simon.gruber@@stadtpark-006.at,,German,Yes,Invalid email

@@ -1,0 +1,37 @@
+// Run in Salesforce Inspector Reloaded (Data Export) or Developer Console (Query Editor)
+
+// 1. Contacts without email (data-quality gap)
+SELECT Id, FirstName, LastName, Account.Name
+FROM Contact
+WHERE Email = null
+
+// 2. Contacts who gave marketing consent (GDPR-safe campaign list)
+SELECT Id, FirstName, LastName, Email
+FROM Contact
+WHERE Marketing_Consent__c = 'Yes' AND Email != null
+
+// 3. Accounts without any contact
+SELECT Id, Name, BillingCity
+FROM Account
+WHERE Id NOT IN (SELECT AccountId FROM Contact)
+
+// 4. Open pipeline by stage
+SELECT StageName, COUNT(Id) deals, SUM(Amount) pipeline
+FROM Opportunity
+WHERE IsClosed = false
+GROUP BY StageName
+
+// 5. Won revenue by industry
+SELECT Account.Industry, SUM(Amount) won
+FROM Opportunity
+WHERE StageName = 'Closed Won'
+GROUP BY Account.Industry
+
+// 6. Loss reasons
+SELECT Loss_Reason__c, COUNT(Id) lost
+FROM Opportunity
+WHERE StageName = 'Closed Lost'
+GROUP BY Loss_Reason__c
+
+// 7. Records loaded by this project (External ID check)
+SELECT COUNT() FROM Account WHERE External_ID__c LIKE 'ACC-%'
