@@ -15,7 +15,7 @@ Goal: load only trustworthy data, stop new bad data at entry, and give sales a r
 | Area | What I do | Salesforce feature | Status |
 |---|---|---|---|
 | Data cleaning | Standardised industry, country, phone, names, consent, dates; flagged duplicates and orphans | Python (pandas) | ✅ Done |
-| Data model | External IDs, consent and loss-reason fields, picklist values | Object Manager, custom fields | 🔄 In progress |
+| Data model | External IDs, consent and loss-reason fields, picklist values | Object Manager, custom fields | ✅ Done |
 | Data load | Upsert of Accounts → Contacts → Opportunities with parent lookup via External ID | dataloader.io | 🔄 In progress |
 | Data quality at entry | 6 validation rules (email, postal code, loss reason, amounts) | Validation Rules | 🔄 In progress |
 | Duplicates | Matching + duplicate rules, manual review of possible duplicate accounts | Duplicate Management | ⏳ Planned |
@@ -54,10 +54,10 @@ Full list of checks: [`data/clean/data_quality_report.md`](data/clean/data_quali
 
 | Check | Result |
 |---|---|
-| Accounts loaded | __ / 44 |
-| Contacts loaded | __ / 124 |
+| Accounts loaded | **44 / 44** ✅ |
+| Contacts loaded | **124 / 124** ✅ (linked to accounts via External ID lookup) |
 | Opportunities loaded | __ / 65 |
-| Load errors | __ |
+| Load errors | **0** |
 | Validation rules tested | __ / 6 |
 | Possible duplicate accounts reviewed | __ merged / __ kept |
 | Open pipeline (€) | __ |
@@ -68,7 +68,10 @@ Full list of checks: [`data/clean/data_quality_report.md`](data/clean/data_quali
 
 | | |
 |---|---|
-| Import result | `screenshots/03_account_import.png` |
+| Account upsert – 44 / 0 errors | ![](screenshots/03_account_import_44_successes.png) |
+| Contact mapping – Account lookup via External ID | ![](screenshots/04a_contact_mapping_account_lookup.png) |
+| Contact upsert – 124 / 0 errors | ![](screenshots/04_contact_import_124_successes.png) |
+| Custom fields (Opportunity) | ![](screenshots/02a_opportunity_external_id_loss_reason.png) |
 | Validation rule | `screenshots/05_validation_email.png` |
 | Duplicate rule | `screenshots/10_duplicate_rule.png` |
 | Flow | `screenshots/11_flow.png` |
@@ -91,7 +94,8 @@ Full list of checks: [`data/clean/data_quality_report.md`](data/clean/data_quali
 
 ```
 data/raw/        messy source exports
-data/clean/      load-ready files, rejected records, quality report
+data/clean/      clean files, rejected records, quality report
+data/load/       load files with Salesforce API headers (auto-mapping)
 scripts/         clean_crm_data.py
 salesforce/      validation rules, SOQL queries
 docs/            BUILD_GUIDE.md (step-by-step setup)
