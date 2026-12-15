@@ -50,6 +50,8 @@ Raw CSV export ──► Python cleaning ──► clean files ──► Upsert 
 
 Full list of checks: [`data/clean/data_quality_report.md`](data/clean/data_quality_report.md)
 
+Salesforce report export: [`reports/DQ_Contacts_without_email_2026-12-15.csv`](reports/DQ_Contacts_without_email_2026-12-15.csv) ([xlsx](reports/DQ_Contacts_without_email_2026-12-15.xlsx))
+
 ### In Salesforce  *(updated as each step is built)*
 
 | Check | Result |
@@ -101,6 +103,7 @@ scripts/         clean_crm_data.py
 salesforce/      validation rules, SOQL queries
 docs/            BUILD_GUIDE.md (step-by-step setup)
 screenshots/     evidence from the org
+reports/         report exports from Salesforce
 ```
 
 ## Run
