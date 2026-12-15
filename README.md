@@ -77,7 +77,6 @@ Full list of checks: [`data/clean/data_quality_report.md`](data/clean/data_quali
 | Rule: postal code required (AT) | ![](screenshots/06_validation_postal_code_required.png) |
 | Report: contacts without email (5) | ![](screenshots/07_report_contacts_without_email.png) |
 | Custom fields (Opportunity) | ![](screenshots/02a_opportunity_external_id_loss_reason.png) |
-| Validation rule | `screenshots/05_validation_email.png` |
 
 
 ---
