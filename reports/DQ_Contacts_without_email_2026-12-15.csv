@@ -1,9 +1,6 @@
-Show: All accounts
-Date Field: Created Date equals Custom (08.12.2026 to null)
-Email equals 
-Account Name  ↑
-Alpen Hotel GmbH
-Kahlenberg Technik KG
-Karl Bürodienst GmbH
-Mariahilf Hotel AG
-Naschmarkt Bildungs KG
+Account Name,First Name,Last Name,Title,Mailing City,Mailing Zip/Postal Code,Phone,Email
+Alpen Hotel GmbH,David,Schmid,Office Manager,Graz,8010,+436643583206,
+Kahlenberg Technik KG,Florian,Winkler,Einkauf,Graz,8010,+436646577416,
+Karl Bürodienst GmbH,Florian,Gruber,Geschäftsführung,St. Pölten,3100,+436641454696,
+Mariahilf Hotel AG,Tobias,Fuchs,Office Manager,Wien,1010,+436649488613,
+Naschmarkt Bildungs KG,Jakob,Gruber,Office Manager,Graz,8010,+436646442103,
