@@ -17,11 +17,11 @@ Goal: load only trustworthy data, stop new bad data at entry, and give sales a r
 | Data cleaning | Standardised industry, country, phone, names, consent, dates; flagged duplicates and orphans | Python (pandas) | ✅ Done |
 | Data model | External IDs, consent and loss-reason fields, picklist values | Object Manager, custom fields | ✅ Done |
 | Data load | Upsert of Accounts → Contacts → Opportunities with parent lookup via External ID | dataloader.io | 🔄 In progress |
-| Data quality at entry | 6 validation rules (email, postal code, loss reason, amounts) | Validation Rules | 🔄 In progress |
+| Data quality at entry | 6 validation rules (consent needs email, postal code, loss reason, amounts) – 2 live | Validation Rules | 🔄 2 / 6 |
 | Duplicates | Matching + duplicate rules, manual review of possible duplicate accounts | Duplicate Management | ⏳ Planned |
 | Automation | Task created automatically when an opportunity is won | Record-Triggered Flow | ⏳ Planned |
 | Security | Least-privilege permission set for a data steward role | Permission Sets, FLS | ⏳ Planned |
-| Reporting | Data-quality and pipeline reports + dashboard | Reports & Dashboards | 🔄 In progress |
+| Reporting | Data-quality and pipeline reports + dashboard – first report live | Reports & Dashboards | 🔄 1 report |
 | Checks | SOQL queries for gaps and KPIs | SOQL, Salesforce Inspector | ⏳ Planned |
 
 ---
@@ -58,7 +58,8 @@ Full list of checks: [`data/clean/data_quality_report.md`](data/clean/data_quali
 | Contacts loaded | **124 / 124** ✅ (linked to accounts via External ID lookup) |
 | Opportunities loaded | __ / 65 |
 | Load errors | **0** |
-| Validation rules tested | __ / 6 |
+| Validation rules tested | **2 / 6** ✅ (consent needs email · postal code required) |
+| Contacts without email (report) | **5** – of which 3 with marketing consent |
 | Possible duplicate accounts reviewed | __ merged / __ kept |
 | Open pipeline (€) | __ |
 
@@ -71,13 +72,13 @@ Full list of checks: [`data/clean/data_quality_report.md`](data/clean/data_quali
 | Account upsert – 44 / 0 errors | ![](screenshots/03_account_import_44_successes.png) |
 | Contact mapping – Account lookup via External ID | ![](screenshots/04a_contact_mapping_account_lookup.png) |
 | Contact upsert – 124 / 0 errors | ![](screenshots/04_contact_import_124_successes.png) |
+| Account with linked contacts | ![](screenshots/04b_account_with_linked_contacts.png) |
+| Rule: consent needs email | ![](screenshots/05_validation_consent_requires_email.png) |
+| Rule: postal code required (AT) | ![](screenshots/06_validation_postal_code_required.png) |
+| Report: contacts without email (5) | ![](screenshots/07_report_contacts_without_email.png) |
 | Custom fields (Opportunity) | ![](screenshots/02a_opportunity_external_id_loss_reason.png) |
 | Validation rule | `screenshots/05_validation_email.png` |
-| Duplicate rule | `screenshots/10_duplicate_rule.png` |
-| Flow | `screenshots/11_flow.png` |
-| Dashboard | `screenshots/14_dashboard.png` |
 
-<!-- Replace the table above with images, e.g. ![Dashboard](screenshots/14_dashboard.png) -->
 
 ---
 
@@ -86,6 +87,7 @@ Full list of checks: [`data/clean/data_quality_report.md`](data/clean/data_quali
 - **Upsert on External ID** instead of insert → reloads never create duplicates.
 - **Empty consent = No consent** → GDPR-safe default for marketing lists.
 - **Possible duplicates are not auto-deleted** → same name with different legal form (GmbH vs. KG) can be two real companies; reviewed manually.
+- **Test every rule, keep only rules that add value** → the standard Email field already validates format, so the format rule was replaced by a consent rule.
 - **Reject instead of guess** → records missing required data go to a review file, not into the CRM.
 
 ---
